@@ -1,4 +1,4 @@
-# Caribe Media Chess Club
+# Caribe Media Chess Club 2.0
 Portal en español para gestionar competiciones y consultar resultados y rating interno del club. Monolito Next.js con PostgreSQL, Prisma y autenticación SSR de Supabase.
 
 ## Desarrollo local
